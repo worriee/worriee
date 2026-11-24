@@ -1,7 +1,6 @@
 <table>
   <tr>
     <td width="50%"><img src="./terminal.svg" width="100%" /></td>
-    <td width="50%"><img src="https://ghstats.dev/api/card?username=worriee&theme=gruvbox&hide_title=true" width="100%" /></td>
   </tr>
 </table>
 
