@@ -1,25 +1,19 @@
-<table>
-  <tr>
-    <td width="50%"><img src="./terminal.svg" width="100%" /></td>
-  </tr>
-</table>
+<p align="center">
+  <a href="https://git.io/streak-stats"><img src="https://streak-stats.demolab.com?user=worriee&theme=ayu-mirage&date_format=n%2Fj%5B%2FY%5D&card_width=550&card_height=200" alt="GitHub Streak" /></a>
+</p>
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=worrie&theme=ayu-mirage&date_format=n%2Fj%5B%2FY%5D)](https://git.io/streak-stats)
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-52525b?style=for-the-badge)](https://julrym.vercel.app)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/julry-mahilum-91a47240a)
-[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:julrymahilum12@gmail.com)
+<p align="center">
+  <img src="./terminal.svg" width="550" height="389" alt="terminal" />
+</p>
 
-### Featured Repos
-
-- **[tuon-ai](https://github.com/worriee/tuon-ai)** — AI learning assistant: multi-model notes & quizzes
-- **[uveworkflow](https://github.com/worriee/uveworkflow)** — structured AI coding workflow with memory + personas
-- **[pi-worrie](https://github.com/worriee/pi-worrie)** — personal Pi CLI extensions, semi-automated UVE
-- **[SimpleNoteApp](https://github.com/worriee/SimpleNoteApp)** — Android app: YouTube videos → Gemini study notes
-- **[web-loaderbyjimzxworrie](https://github.com/worriee/web-loaderbyjimzxworrie)** — PWA data-loading app, Supabase + Redis
-- **[StudyHub-Progress](https://github.com/worriee/StudyHub-Progress)** — study marketplace desktop app, college project
+<p align="center">
+  <a href="https://julrym.vercel.app"><img src="https://img.shields.io/badge/PORTFOLIO-52525b?style=for-the-badge" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/julry-mahilum-91a47240a"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:julrymahilum12@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
 ### About Me
 
 > _"slow but curious."_
 
-I build web, apps and PWA with AI integrations, I make automation tools to build/improve my workflow, I make automation scripts too. 
+I build web, apps and PWA with AI integrations, I make automation tools to build/improve my workflow, I make automation scripts too.
