@@ -21,4 +21,4 @@
 
 > _"slow but curious."_
 
-I build web and applications (PWA) with AI integration, and I make semi-automated tools to build/improve my agentic workflow.
+I build web, apps and PWA with AI integrations, I make automation tools to build/improve my workflow, I make automation scripts too. 
